@@ -1,0 +1,10 @@
+[project]
+name = "evernote-mcp"
+version = "1.0.0"
+description = "MCP server for Evernote — Claude Desktop integration"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "evernote3>=1.25.14",
+]
+
